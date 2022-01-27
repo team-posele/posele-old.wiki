@@ -6,6 +6,7 @@ Welcome to the posele wiki! Here are some links:
 
 ### Firebase
 - [How to Build a React Native App and Integrate It with Firebase](https://www.freecodecamp.org/news/react-native-firebase-tutorial/)
+- [Machine Learning](https://console.firebase.google.com/u/0/project/fir-demo-project/ml)
 
 ### Prettier AirBnB
 - [prettier-airbnb-config](https://www.npmjs.com/package/prettier-airbnb-config)
