@@ -1,0 +1,5 @@
+Welcome to the posele wiki! Here are some links: 
+## tools documentation
+- [markdown basics](https://daringfireball.net/projects/markdown/basics)
+- [GitHub flavored markdown syntax](https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax)
+- [linking a pull request to an issue](https://docs.github.com/en/issues/tracking-your-work-with-issues/linking-a-pull-request-to-an-issue)
