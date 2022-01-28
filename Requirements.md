@@ -63,6 +63,7 @@ _Users can now select a new game mode: local hot-phone multiplayer ("party mode"
 - [ ] The game will rapidly display a posele for each player with a short delay and message to PASS
       the device between each
 - [ ] After all poseles are complete, show a scoreboard showing the results for each player
+- [ ] Highlight screen to indicate whether too close or too far.
 
   </details>
 
@@ -81,6 +82,10 @@ _Users can now select a new game mode: local hot-phone multiplayer ("party mode"
 - [ ] Add/remove friends by username
 - [ ] Each user friends list
 - [ ] Friends private leader board
+
+**gameplay** 
+
+- [ ] Display message if user was too close or too far after round
 
 **engineering requirements**
 
