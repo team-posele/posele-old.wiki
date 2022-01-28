@@ -128,6 +128,8 @@ _Users can now select a new game mode: local hot-phone multiplayer ("party mode"
 
 - [ ] altering difficulty changes the selection of poseles available and time limit
 
+- [ ] Upperbody/selfie mode: easier to play, office friendly
+
 **engineering requirements**
 
 - [ ] Admin panel - admin users can access backend and add/edit/delete users, poseles, and
